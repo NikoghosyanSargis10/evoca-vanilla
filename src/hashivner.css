@@ -1,0 +1,161 @@
+.acc-page-wrapper {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 25px 20px 80px;
+}
+
+.acc-breadcrumb {
+  font-size: 12px;
+  color: #777777;
+  margin-bottom: 24px;
+}
+
+.acc-hero-banner {
+  display: flex;
+  background-color: #f5f5f7;
+  border-radius: 12px;
+  overflow: hidden;
+  min-height: 290px;
+  margin-bottom: 50px;
+}
+
+.acc-hero-text {
+  flex: 1;
+  padding: 45px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.acc-hero-text h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f1f1f;
+  margin-bottom: 16px;
+}
+
+.acc-hero-text p {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #4a4a4a;
+}
+
+.acc-hero-img-box {
+  flex: 1.1;
+}
+
+.acc-hero-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.acc-content-layout {
+  display: flex;
+  gap: 35px;
+  align-items: flex-start;
+}
+
+.acc-socials-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.acc-socials-sidebar a {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #555555;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.acc-main-info {
+  flex: 1;
+}
+
+.acc-info-paragraph {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #333333;
+  margin-bottom: 16px;
+}
+
+.acc-info-paragraph a {
+  color: #6400dc;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.acc-section-heading {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1f1f1f;
+  margin: 35px 0 18px;
+  text-transform: uppercase;
+}
+
+.acc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.acc-item {
+  border: 1px solid #e2e2e6;
+  border-radius: 8px;
+  background-color: #ffffff;
+  transition: border-color 0.2s;
+}
+
+.acc-item.open {
+  border-color: #6400dc;
+}
+
+.acc-header {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.acc-arrow {
+  color: #6400dc;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.acc-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1f1f1f;
+}
+
+.acc-body {
+  padding: 0 20px 18px 46px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #4a4a4a;
+}
+
+@media (max-width: 768px) {
+  .acc-hero-banner,
+  .acc-content-layout {
+    flex-direction: column;
+  }
+  .acc-socials-sidebar {
+    flex-direction: row;
+  }
+}

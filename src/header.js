@@ -8,7 +8,7 @@ export function Header() {
         </div>
 
         <div class="texterMejiDiv">
-          <div class="text">Բիզնես</div>
+          <a class="text">Բիզնես</a>
           <div class="text">Ակնթարթային վճարումներ</div>
           <div class="text">Մեր մասին</div>
           <div class="text">Նորություններ</div>
@@ -45,23 +45,21 @@ export function Header() {
       </div>
     </header>
 
-    <div class="down-header">
-      <img onclick="openHome()" class="logo-for-evoca" src="https://newmag.am/public/front/assets//images/pages/fest_summer/evoca.png" alt="Evocabank Logo">
-<a onclick="openVarker()" href="javascript:void(0)">Վարկեր</a>
-  <a onclick="openQarter()" href="javascript:void(0)">Քարտեր</a>
-<a onclick="openAvandner()" href="javascript:void(0)">Ավանդներ</a>
+<div class="down-header">
+  <img onclick="navigate('/')" style="cursor:pointer;" class="logo-for-evoca" src="https://newmag.am/public/front/assets//images/pages/fest_summer/evoca.png" alt="Evocabank Logo">
+  <a onclick="navigate('/varker')" href="javascript:void(0)">Վարկեր</a>
+  <a onclick="navigate('/qarter')" href="javascript:void(0)">Քարտեր</a>
+  <a onclick="navigate('/avandner')" href="javascript:void(0)">Ավանդներ</a>
+  <a onclick="navigate('/hashivner')" href="javascript:void(0)">Հաշիվներ</a>
+  <a href="#">Փոխանցումներ</a>
+  <a href="#">Արժեթղթեր</a>
+  <a href="#">EvocaSALARY</a>
+  <a href="#">EvocaTOUCH</a>
+  <div class="button-click">
+    <button class="online-bank-btn">EvocaONLINE</button>
+  </div>
+</div>
 
-
- 
-      <a href="#">Հաշիվներ</a>
-      <a href="#">Փոխանցումներ</a>
-      <a href="#">Արժեթղթեր</a>
-      <a href="#">EvocaSALARY</a>
-      <a href="#">EvocaTOUCH</a>
-      <div class="button-click">
-        <button class="online-bank-btn">EvocaONLINE</button>
-      </div>
     </div>
-
-    `
+  `
 }

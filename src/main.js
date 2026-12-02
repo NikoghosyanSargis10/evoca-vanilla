@@ -10,12 +10,14 @@ import { initAnimations } from './animation.js';
 import { ecoCardsHTML } from './EvocaCard.js';
 import { evocaBestCards } from './data.js';
 import { newsCardsHTML } from './NewsCards.js';
+import { showHashivner } from './hashivner.js';
 
 
 window.openHome = showHome;
 window.openVarker = showVarker;
 window.openQarter = showQarter;
 window.openAvandner = avandnerQarter;
+window.showHashivner = showHashivner;
 
 export function showHome() {
   const thumbCardsHTML = evocaBestCards.map(card => `
@@ -576,3 +578,26 @@ const calcGroups = document.querySelectorAll(".calc-item-group");
   }
 
   
+  const routes = {
+  '/': showHome,
+  '/varker': showVarker,
+  '/qarter': showQarter,
+  '/avandner': avandnerQarter,
+  '/hashivner': showHashivner,
+};
+
+export function navigate(path) {
+  window.history.pushState({}, '', path);
+  renderRoute();
+}
+
+function renderRoute() {
+  const pageFn = routes[window.location.pathname] || showHome;
+  pageFn();
+  window.scrollTo(0, 0);
+}
+
+window.addEventListener('popstate', renderRoute);
+window.navigate = navigate;
+
+renderRoute();
