@@ -11,8 +11,10 @@ import { ecoCardsHTML } from './EvocaCard.js';
 import { evocaBestCards } from './data.js';
 import { newsCardsHTML } from './NewsCards.js';
 import { showHashivner } from './hashivner.js';
+import { showPoxancumner } from './poxancumner.js';
 
 
+window.showPoxancumner = showPoxancumner;
 window.openHome = showHome;
 window.openVarker = showVarker;
 window.openQarter = showQarter;
@@ -584,6 +586,7 @@ const calcGroups = document.querySelectorAll(".calc-item-group");
   '/qarter': showQarter,
   '/avandner': avandnerQarter,
   '/hashivner': showHashivner,
+  '/poxancumner': showPoxancumner,
 };
 
 export function navigate(path) {

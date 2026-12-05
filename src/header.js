@@ -51,7 +51,8 @@ export function Header() {
   <a onclick="navigate('/qarter')" href="javascript:void(0)">Քարտեր</a>
   <a onclick="navigate('/avandner')" href="javascript:void(0)">Ավանդներ</a>
   <a onclick="navigate('/hashivner')" href="javascript:void(0)">Հաշիվներ</a>
-  <a href="#">Փոխանցումներ</a>
+<a onclick="navigate('/poxancumner')" href="javascript:void(0)">Փոխանցումներ</a>
+
   <a href="#">Արժեթղթեր</a>
   <a href="#">EvocaSALARY</a>
   <a href="#">EvocaTOUCH</a>
